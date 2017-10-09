@@ -1,3 +1,3 @@
 Welcome to the Arduino wiki!
 
-Ideas
+[Ideas](https://github.com/uxsanchez/Arduino/wiki/Ideas)
