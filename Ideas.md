@@ -18,3 +18,4 @@ Take the vinyl record and put it, then see the numbers. Enter them in the code. 
 ## Escape room 02 -- UNEXPECTED WHALE
 
 Making scuba diving by the costa brava, suddenly without noticing you see a whale in front. Does not give you time to react, and the whale eats you. The whale is going to swallow the food that has inside in half an hour, so it is time to get out of there! Be fast and think smart!
+Whale's teeth form a number.
