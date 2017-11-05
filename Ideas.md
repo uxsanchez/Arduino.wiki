@@ -1,21 +1,5 @@
-## Escape Room 01 -- AVALANCHE IN ANDORRA
-Travelling through the mountains of Andorra, you see yourself caught up in a terrible snowstorm. When you nearly already missed the hope of saving, in the distance you see an abandoned cabin. Without hesitation, you enter to save you from the storm. But just when you close the door, an avalanche left buried hut.You can not survive inside since you only have gasoline generator for one more hour. So you need to find a way out. But then, you begin to understand that something weird occurs in this cabin…the door once is closed can’t be opened anymore…
+## Escape Room -- CAUGHT UP IN CLASS
 
-But when you close the door you find a note saying this:
+As a normal day in ELISAVA, you finish class at 21:45 and the security member that locks the doors of all the classes everyday leaves you trapped inside the class. You start trying to open the door normally but you just can exit if you find the keys. So now you have to find the way out, be fast and think smart! 
 
-If you dare to enter my house, the only way going out is finding me! So maybe the lights can give you an idea and you can start finding the way out!
-
-6 random lights each one has a number
-
-Now you could start a fire! Take the trunks, each of them has the number of one light and order them in the way they started lighting. Ordering them each has a letter that putting them together they are a word. FRAMES
-
-Now they are four frames in the wall with a color around, you have to see which one does not match and take it from the bomb.
-
-Close to the bomb there is a note where says: try to look in a different way listening to music.
-
-Take the vinyl record and put it, then see the numbers. Enter them in the code. A MAN APPEARS WITH THE KEYS.
-
-## Escape room 02 -- UNEXPECTED WHALE
-
-Making scuba diving by the costa brava, suddenly without noticing you see a whale in front. Does not give you time to react, and the whale eats you. The whale is going to swallow the food that has inside in half an hour, so it is time to get out of there! Be fast and think smart!
-Whale's teeth form a number.
+When the door was closed, a clue note from below appeared, saying this: THE LIGHTS WILL GUIDE YOUR WAY OUT. Having this you start thinking what can it mean, and you find some lights in a table. When you get there six leds with a number below each one start lightning in a random order, and under this, something is written: DRAW ME IN ORDER. So you start thinking what draw can be and you start searching where you could draw. You see some pens in the table that have a number and a letter each, so you try to put them in the order each light was lighted up. This pens in order form a  
