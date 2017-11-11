@@ -2,11 +2,14 @@
 
 As a normal day in ELISAVA, you finish class at 21:45 and the security member that locks the doors of all the classrooms everyday leaves you trapped inside. The university closes the doors at 21:50, so now you have five minutes to find the way out, be fast and think smart! 
 
-Inside the classroom there are some chairs, some tables, some posters on the walls, some books in the teachers table, a computer, a blackboard and your belongings. And you see there is something written on the blackboard, as this:
+Once the door was closed the time starts! (there is a timer on the screen that goes changing colors and producing sounds while the time runs out) Inside the classroom there are some chairs, some tables, some posters on the walls, some books in the teachers table, a computer, a blackboard and your belongings. And you see there is something written on the blackboard, as this:
 
 BLACKBOARD & TABLES __________ (answer: rectangle)
+
 TABLE LEG & PLUG __________ (answer: circle)
+
 ERASER & LETTER OF THE KEYBOARD ________ (answer: square)
+
 SETSQUARE & SQUARE (escuadra y cartabón) _________ (answer: triangle)
 
 In this phase you had to think what do they have in common these objects. The answer in all of them is going to be a shape, as cylinder, rectangle, square or triangle. Then comes the part in where you have to do something with the results you have just obtained. So you see some posters on the walls with some shapes. 
