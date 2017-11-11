@@ -1,9 +1,20 @@
 ## Escape Room - CAUGHT UP IN CLASS
 
-As a normal day in ELISAVA, you finish class at 21:45 and the security member that locks the doors of all the classes everyday leaves you trapped inside the class. You start trying to open the door normally but you just can exit if you find the keys. So now you have to find the way out, be fast and think smart! 
+As a normal day in ELISAVA, you finish class at 21:45 and the security member that locks the doors of all the classrooms everyday leaves you trapped inside. The university closes the doors at 21:50, so now you have five minutes to find the way out, be fast and think smart! 
 
-When the door was closed, a clue note from below appeared, saying this: THE LIGHTS WILL GUIDE YOUR WAY OUT. Having this you start thinking what can it mean, and you find some lights in a table. When you get there six leds with a number below each one start lightning in a random order, and under this, something is written: DRAW ME IN ORDER. So you start thinking what draw can be and you start searching where you could draw. You see some pens in the table that have a number and a letter each, so you try to put them in the order each light was lighted up. This pens in order form a word: ERASER.  
+Inside the classroom there are some chairs, some tables, some posters on the walls, some books in the teachers table, a computer, a blackboard and your belongings. And you see there is something written on the blackboard, as this:
 
-Know you think why this word appeared and you se a circuit of conductive ink that has a space with an eraser shape. And the eraser has a metal thing underneath, so you decide to put it on that space. Suddenly, a ball in a platform falls down and rolls to a green circle base.
+BLACKBOARD & TABLES __________ (answer: rectangle)
+TABLE LEG & PLUG __________ (answer: circle)
+ERASER & LETTER OF THE KEYBOARD ________ (answer: square)
+SETSQUARE & SQUARE (escuadra y cartabón) _________ (answer: triangle)
 
-Here you find a 
+In this phase you had to think what do they have in common these objects. The answer in all of them is going to be a shape, as cylinder, rectangle, square or triangle. Then comes the part in where you have to do something with the results you have just obtained. So you see some posters on the walls with some shapes. 
+
+You start relating these two things and finally find all these four shapes on the posters. Here the idea would be that you have to touch the four posters that have this shapes at the same time. That's why you need two people for the game, because you would have to press the four posters (2 each one) at the same time, and you would need teamwork and coordination for this. The posters would be something like this:
+
+POSTERS
+
+So from this 8 posters 4 would be the right ones. Once the right ones are pressed the screen will appear in red and with a number in the middle. So you would have to think what this can mean, and find between the books one in red. Once you´ve take it you would have to search for the number of the page that was on the screen. In this page of the book appears a bauhaus design chair called "chair in red and blue" of Gerrit Rietveld. 
+
+In the classroom all the chairs are white except for one that is red. You would have to relate this two chairs and go to red chair of the classroom. Here you need to think what you can do with a chair, there's not anything easier than sitting on it, that why it is created! So when you are seated something with a voice appears on the screen saying the door was opened and that you are able to get out now! 
