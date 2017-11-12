@@ -18,6 +18,8 @@ You start relating these two things and finally find all these four shapes on th
 
 POSTERS
 
-So from this 8 posters 4 would be the right ones. Once the right ones are pressed the screen will appear in red and with a number in the middle. So you would have to think what this can mean, and find between the books one in red. Once you´ve take it you would have to search for the number of the page that was on the screen. In this page of the book appears a bauhaus design chair called "chair in red and blue" of Gerrit Rietveld. 
+So from this 8 posters 4 would be the right ones. Once the right ones are pressed the screen will appear in orange and with a number (66) in the middle. So you would have to think what this can mean, and find between the books one in red. Once you´ve take it you would have to search for the number of the page that was on the screen (p. 66). In this page of the book appears a famous design chair called "S chair" of Verner Panton. 
+
+PHOTO OF THE PAGE OF THE BOOK
 
 In the classroom all the chairs are white except for one that is red. You would have to relate this two chairs and go to red chair of the classroom. Here you need to think what you can do with a chair, there's not anything easier than sitting on it, that why it is created! So when you are seated something with a voice appears on the screen saying the door was opened and that you are able to get out now! 
