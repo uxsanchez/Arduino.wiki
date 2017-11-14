@@ -1,10 +1,10 @@
-## What do we need?
+# What do we need?
 
-# Electric components
+## Electric components
 
 - Arduino Uno
 - 8 piezoceramic discs 35MM 2.3KH
 
-# Scenic components
+## Scenic components
 
 - 8 painting posters
