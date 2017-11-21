@@ -2,8 +2,12 @@
 
 ## Electric components
 
-- Arduino Uno
-- 8 piezoceramic discs 35MM 2.3KH
+- 1 x Arduino Uno
+- 1 x Protoboard
+- 8 x Buttons
+- 1 x FSR sensor 406 of 44x44mm
+- 9 x Resistances
+- Wires 
 
 ## Scenic components
 
