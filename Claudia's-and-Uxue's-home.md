@@ -3,7 +3,9 @@ Welcome to our Arduino wiki!
 We are Claudia and Uxue! And this is our project!
 
 ## Index
-* [Ideas](https://github.com/uxsanchez/Arduino/wiki/Ideas)
+* [First Ideas](https://github.com/uxsanchez/Arduino/wiki/First Ideas)
+
+* [Final Idea](https://github.com/uxsanchez/Arduino/wiki/Final Idea)
 
 * [Components](https://github.com/uxsanchez/Arduino/wiki/Components)
 
