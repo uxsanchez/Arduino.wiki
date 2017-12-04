@@ -13,9 +13,9 @@ The scape room is divided into several tests, so we will explain them step by st
 
 * [Code](https://github.com/uxsanchez/Arduino/wiki/Code)
 
-* [Music and Videos](https://github.com/uxsanchez/Arduino/wiki/Music-and-Videos)
-
 * [Diagram](https://github.com/uxsanchez/Arduino/wiki/Diagram)
+
+* [Music and Videos](https://github.com/uxsanchez/Arduino/wiki/Music-and-Videos)
 
 * [Photos of the scape room test](https://github.com/uxsanchez/Arduino/wiki/Photos-of-the-scape-room-test)
 
