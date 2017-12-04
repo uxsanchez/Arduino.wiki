@@ -17,7 +17,7 @@ https://github.com/hidalgoclau/Arduino-Proyect/blob/master/7.jpg
 https://github.com/hidalgoclau/Arduino-Proyect/blob/master/8.jpg
 
 
-2.Third test: We shoud a book and the 66 page of the book
+2.Third test: We use a book and  66 page of the book
 
 https://github.com/hidalgoclau/Arduino-Proyect/blob/master/WhatsApp%20Image%202017-12-04%20at%2012.34.32.jpeg
 
