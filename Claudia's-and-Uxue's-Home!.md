@@ -5,9 +5,9 @@ We are studying third course in engineering in Elisava School of Design and Enge
 The scape room is divided into several tests, so we will explain them step by step. 
 
 ## Index
-* [First Ideas](https://github.com/uxsanchez/Arduino/wiki/First_Ideas)
+* [First Ideas](https://github.com/uxsanchez/Arduino/wiki/First Ideas)
 
-* [Final Idea](https://github.com/uxsanchez/Arduino/wiki/Final_Idea)
+* [Final Idea](https://github.com/uxsanchez/Arduino/wiki/Final Idea)
 
 * [Components](https://github.com/uxsanchez/Arduino/wiki/Components)
 
