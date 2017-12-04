@@ -1,1 +1,1 @@
-This is our diagram; 
+This is our bottons diagram; https://github.com/hidalgoclau/Arduino-Proyect/blob/master/Capture2.PNG
