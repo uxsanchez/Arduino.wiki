@@ -32,3 +32,4 @@ So from this 8 posters 4 would be the right ones. Once the right ones are presse
 PHOTO OF THE PAGE OF THE BOOK
 
 In the classroom all the chairs are white except for one that is red. You would have to relate this two chairs and go to red chair of the classroom. Here you need to think what you can do with a chair, there's not anything easier than sitting on it, that why it is created! So when you are seated something with a voice appears on the screen saying the door was opened and that you are able to get out now! 
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/WhatsApp%20Image%202017-12-04%20at%2012.56.26.jpeg)
