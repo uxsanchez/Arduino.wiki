@@ -3,6 +3,12 @@ So our code, firstly, will be divided in the following parts:
 
 ## ARDUINO
 
-Code1
+[Code 1](https://github.com/uxsanchez/Arduino/wiki/Code_1)
+
+[Code 2](https://github.com/uxsanchez/Arduino/wiki/Code_2)
 
 ## PROCESSING
+
+[Code 3](https://github.com/uxsanchez/Arduino/wiki/Code_1)
+
+[Code 4](https://github.com/uxsanchez/Arduino/wiki/Code_2)
