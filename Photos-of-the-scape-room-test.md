@@ -1,5 +1,6 @@
-**1.these pictures go on the screen and indicate when you can start playing since since you start it until you can start playing there is a loading time**
+**1.These pictures go on the screen and indicate when you can start playing since since you start it until you can start playing there is a loading time**
 
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/loading.png)
 
 **2.This pictures will be in the wall in the second test:** 
 
