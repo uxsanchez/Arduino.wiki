@@ -15,10 +15,11 @@ https://github.com/hidalgoclau/Arduino-Proyect/blob/master/Star%20Trek%20Soundtr
 
 Videos and Music that we had taken: 
 
-Music 
+**Music **
+
 https://github.com/hidalgoclau/Arduino-Proyect/blob/master/Effect.aiff
 
-Videos 
+**Videos** 
 
 Presentation: 
 https://github.com/hidalgoclau/Arduino-Proyect/blob/master/VIDEOPRESENTATION.mp4
