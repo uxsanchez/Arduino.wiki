@@ -12,7 +12,6 @@ https://learn.adafruit.com/force-sensitive-resistor-fsr/using-an-fsr
 Other inspitaion proyect:
 https://descubrearduino.com/una-chaqueta-que-cambia-de-color/
 
-
 We look at ideas from other scaperroms for ours (some inspiration): 
 https://www.chickenbanana.com/es?gclid=CjwKCAiA07PRBRBJEiwAS20SIBlr1kIVNWkaklPjIE_LBye9Wfr6ScE93g73-q0XtqRfj4hmT3SqkxoCN-gQAvD_BwE
 
