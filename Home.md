@@ -18,13 +18,13 @@ The scape room is divided into several tests, so we will explain them step by st
 
 [Flowchart](https://github.com/uxsanchez/Arduino/wiki/Flowchart)
 
-[First_Separated_Codes](https://github.com/uxsanchez/Arduino/wiki/First_Separated_Codes)
+[First Separated Codes](https://github.com/uxsanchez/Arduino/wiki/First_Separated_Codes)
 
 [Music and Videos](https://github.com/uxsanchez/Arduino/wiki/Music-and-Videos)
 
 ### IMPLEMENTATION
 
-[Final_Code](https://github.com/uxsanchez/Arduino/wiki/Final_Code)
+[Final Code](https://github.com/uxsanchez/Arduino/wiki/Final_Code)
 
 [Diagram](https://github.com/uxsanchez/Arduino/wiki/Diagram)
 
