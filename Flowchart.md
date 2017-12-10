@@ -4,4 +4,4 @@ The flowchart or activity diagram is the graphic representation of our process. 
 ![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/DIAGRAMA%20DE%20FLUJO.pdf)
 
 
-https://github.com/hidalgoclau/Arduino-Proyect/blob/master/DIAGRAMA%20DE%20FLUJO.pdf
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/DIAGRAMA%20DE%20FLUJO.pdf)
