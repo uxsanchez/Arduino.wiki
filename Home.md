@@ -5,20 +5,31 @@ We are studying third course in engineering in Elisava School of Design and Enge
 The scape room is divided into several tests, so we will explain them step by step. 
 
 ## Index
-* [First Ideas](https://github.com/uxsanchez/Arduino/wiki/First_Ideas)
 
-* [Final Idea](https://github.com/uxsanchez/Arduino/wiki/Final_Idea)
+### INSPIRATION
 
-* [Components](https://github.com/uxsanchez/Arduino/wiki/Components)
+[First Ideas](https://github.com/uxsanchez/Arduino/wiki/First_Ideas)
 
-* [Code](https://github.com/uxsanchez/Arduino/wiki/Code)
+[Final Idea](https://github.com/uxsanchez/Arduino/wiki/Final_Idea)
 
-* [Diagram](https://github.com/uxsanchez/Arduino/wiki/Diagram)
+###IDEATION
 
-* [Music and Videos](https://github.com/uxsanchez/Arduino/wiki/Music-and-Videos)
+[Components](https://github.com/uxsanchez/Arduino/wiki/Components)
 
-* [Photos of the scape room test](https://github.com/uxsanchez/Arduino/wiki/Photos-of-the-scape-room-test)
+[Flowchart](https://github.com/uxsanchez/Arduino/wiki/Flowchart)
 
-* [Prototype](https://github.com/uxsanchez/Arduino/wiki/Prototype)
+[First Separated Codes](https://github.com/uxsanchez/Arduino/wiki/First Separated Codes)
 
-* [Bibliography](https://github.com/uxsanchez/Arduino/wiki/Bibliography)
+[Music and Videos](https://github.com/uxsanchez/Arduino/wiki/Music-and-Videos)
+
+###IMPLEMENTATION
+
+[Final Code](https://github.com/uxsanchez/Arduino/wiki/Final Code)
+
+[Diagram](https://github.com/uxsanchez/Arduino/wiki/Diagram)
+
+[Prototype](https://github.com/uxsanchez/Arduino/wiki/Prototype)
+
+[Video](https://github.com/uxsanchez/Arduino/wiki/Video)
+
+[Bibliography](https://github.com/uxsanchez/Arduino/wiki/Bibliography)
