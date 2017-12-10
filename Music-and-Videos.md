@@ -1,7 +1,9 @@
-Some type of musics we had been proving:
+Some type of musics we had been proving
+
+***
 
 
-![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/Correct%20Answer%20Button%20Sound%20Effect.mp3)
+https://github.com/hidalgoclau/Arduino-Proyect/blob/master/Correct%20Answer%20Button%20Sound%20Effect.mp3
 
 
 https://github.com/hidalgoclau/Arduino-Proyect/blob/master/Correct%20Answer%20Button%20Sound%20Effect.wav
@@ -14,6 +16,8 @@ https://github.com/hidalgoclau/Arduino-Proyect/blob/master/Star%20Trek%20Soundtr
 
 
 Videos and Music that we had taken: 
+***
+
 
 **Music**
 
