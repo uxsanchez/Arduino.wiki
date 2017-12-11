@@ -8,4 +8,4 @@
 - Cable "arduino" : 3€
 ***
 
--Total: 68€
+- Total: 68€
