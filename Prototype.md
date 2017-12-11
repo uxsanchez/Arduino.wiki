@@ -1,3 +1,26 @@
 Here we have all the steps we have done to make our scape room real. 
 
-First we printed all the photos that were glued with blue tack to the wall. These were stuck on top of the buttons so they wouldn't be seen, these buttons were glued in the same way as the pictures on the wall. The cables to which the buttons are connected to the Arduino board were previously welded. Here you have all the photos during the process;
+First we printed all the photos that were glued with blue tack to the wall. These were stuck on top of the buttons so they wouldn't be seen, these buttons were glued in the same way as the pictures on the wall. The cables to which the buttons are connected to the Arduino board were previously welded. Here you have all the photos during the process:
+
+![Imagen 2](https://github.com/uxsanchez/Arduino/blob/master/_1200584.JPG)
+
+![Imagen 3](https://github.com/uxsanchez/Arduino/blob/master/_1200586.JPG)
+
+![Imagen 9](https://github.com/uxsanchez/Arduino/blob/master/_1200609.JPG)
+
+![Imagen 10](https://github.com/uxsanchez/Arduino/blob/master/_1200614.JPG)
+
+![Imagen 11](https://github.com/uxsanchez/Arduino/blob/master/_1200618.JPG)
+
+![Imagen 1](https://github.com/uxsanchez/Arduino/blob/master/_1200580.JPG)
+
+![Imagen 4](https://github.com/uxsanchez/Arduino/blob/master/_1200592.JPG)
+
+![Imagen 5](https://github.com/uxsanchez/Arduino/blob/master/_1200594.JPG)
+
+![Imagen 6](https://github.com/uxsanchez/Arduino/blob/master/_1200597.JPG)
+
+![Imagen 7](https://github.com/uxsanchez/Arduino/blob/master/_1200600.JPG)
+
+![Imagen 8](https://github.com/uxsanchez/Arduino/blob/master/_1200602.JPG)
+
