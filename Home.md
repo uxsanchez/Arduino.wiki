@@ -34,4 +34,6 @@ The scape room is divided into several tests, so we will explain them step by st
 
 [Video of real scape room](https://github.com/uxsanchez/Arduino/wiki/Video-of-real-scape-room)
 
+[Budget] (https://github.com/uxsanchez/Arduino/wiki/Budget)
+
 [Bibliography](https://github.com/uxsanchez/Arduino/wiki/Bibliography)
