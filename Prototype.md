@@ -53,6 +53,8 @@ Once you finish the second test successfully, a screen of the color of one of th
 
 ![Imagen 6](https://github.com/uxsanchez/Arduino/blob/master/_1200597.JPG)
 
+The fourth test is related to the page of the book in which a red chair is seen. Once you think that you have to find a red chair that there is only one in the class to not confuse since the test is relatively short. You will have to sit down .. what is this simple since there are no notes and you re-use common sense, what is done with a chair normally? Sit down. Once you feel a video will appear on the screen telling you that you have passed the test and that you can leave and go home. In the chair we paste with the blue tack the weight sensor. This sensor will detect the weight of the person once seated and will activate the final video
+
 ![Imagen 7](https://github.com/uxsanchez/Arduino/blob/master/_1200600.JPG)
 
 ![Imagen 8](https://github.com/uxsanchez/Arduino/blob/master/_1200602.JPG)
