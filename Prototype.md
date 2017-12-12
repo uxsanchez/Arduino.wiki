@@ -23,18 +23,18 @@ Here you can see only one but this process of gluing is done with the seven butt
 ![Imagen 9](https://github.com/uxsanchez/Arduino/blob/master/_1200609.JPG)
 
 
-For the buttons to work, we had to solder them to the cables. We have only soldered the two outputs of the buttons. This process was done repeatedly with each and every one of the buttons.
+For the buttons to work, we had to solder them to the wires. We have only soldered the two outputs of the buttons. This process was done repeatedly with each and every one of the buttons.
 
 ![Imagen 10](https://github.com/uxsanchez/Arduino/blob/master/_1200614.JPG)
 
 
 
-These buttons were soldered to some cables that were cut to the right size so that we reached the plate. But these cables could not be attached directly to the board so we had to solder the long cables for the second time with the correct cables that had the projections to be able to be connected.
+These buttons were soldered to some wires that were cut to the right size so that we reached the protoboard. But these wires could not be attached directly to the protoboard so we had to solder the long wires for the second time with the correct wires that had the projections to be able to be connected.
 
 ![Imagen 11](https://github.com/uxsanchez/Arduino/blob/master/_1200618.JPG)
 
 
-Once we had the buttons on the wall and all the cables connected, we put the photos on top also stuck at the ends with blue tack.
+Once we had the buttons on the wall and all the wires connected, we put the photos on top also stuck at the ends with blue tack.
 This is the second test that is related to the first. Once you know the forms of the first you must find them in the photos and once you have found you will have to press the buttons at the same time to be able to pass to the second test. Being in front of the test is intuitive to touch the photos since they do not tell you anything and that's when you realize what should be done.
 
 
