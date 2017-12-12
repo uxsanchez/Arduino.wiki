@@ -37,6 +37,7 @@
 
 - 2 chairs 
 
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/WhatsApp%20Image%202017-12-04%20at%2012.56.26.jpeg)
 - 2 books 
 
 ![Imagen 6](https://github.com/uxsanchez/Arduino/blob/master/_1200597.JPG)
