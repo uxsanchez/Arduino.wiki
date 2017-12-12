@@ -5,3 +5,5 @@ We explain some of the improvements that we have detected that will be a positiv
 - Put more tests 
 
 - That there would be interactions with lights and music
+
+- Make the test more difficult with the same time
