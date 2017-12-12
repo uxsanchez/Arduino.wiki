@@ -38,6 +38,6 @@
 - 2 books 
 
 - 1 rubber 
-- 1 Posit 
-- 1 Table 
-- 1 
+- 1 plug 
+- 1 table 
+- 1 post-it 
