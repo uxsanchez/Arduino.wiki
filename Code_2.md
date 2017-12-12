@@ -1,3 +1,5 @@
+This is the code for the pressure sensor. We had to look in Adafruit for the code, and the modify it in the way we needed.
+
 ```java
 int fsrPin = 0;     // the FSR sensor and 10K pulldown are connected to a0
 int fsrReading;     // the analog reading from the FSR resistor divider
