@@ -33,6 +33,11 @@ These buttons were soldered to some cables that were cut to the right size so th
 
 ![Imagen 11](https://github.com/uxsanchez/Arduino/blob/master/_1200618.JPG)
 
+
+Once we had the buttons on the wall and all the cables connected, we put the photos on top also stuck at the ends with blue tack.
+This is the second test that is related to the first. Once you know the forms of the first you must find them in the photos and once you have found you will have to press the buttons at the same time to be able to pass to the second test. Being in front of the test is intuitive to touch the photos since they do not tell you anything and that's when you realize what should be done.
+
+
 ![Imagen 1](https://github.com/uxsanchez/Arduino/blob/master/_1200580.JPG)
 
 ![Imagen 4](https://github.com/uxsanchez/Arduino/blob/master/_1200592.JPG)
