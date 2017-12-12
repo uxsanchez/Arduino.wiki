@@ -3,14 +3,14 @@ Here we have all the steps we have done to make our scape room real.
 First we printed all the photos that were glued with blue tack to the wall. These were stuck on top of the buttons so they wouldn't be seen, these buttons were glued in the same way as the pictures on the wall. The cables to which the buttons are connected to the Arduino board were previously welded. Here you have all the photos during the process:
 ***
 
-The objective of the first test is to draw on the postulates the shapes of each object written on the left. This test is very simple, it is also necessary to do the second test. 
+The objective of the first test is to draw on the post-it the shapes of each object written on the left. This test is very simple, it is also necessary to do the second test. 
 There will be many objects in the table and class. It is necessary to notice well since the forms can be changed, for example: the concept of the shape of a rubber is round or as much square, although there are triangular as in this case. There will be a rubber band on one of the tables and it will be triangular. This test is located near the classroom door, and will be the first one that the players see.
 
 
 ![Imagen 2](https://github.com/uxsanchez/Arduino/blob/master/_1200584.JPG)
 
-This posit is not a test, but a guide for the second test, it is in the second table and it indicates with the arrow where the players must go to perform the second test while the time is running. 
-What is written in the posit is what should be done in the next test.
+This post-it is not a test, but a guide for the second test, it is in the second table and it indicates with the arrow where the players must go to perform the second test while the time is running. 
+What is written in the post-it is what should be done in the next test.
 
 
 ![Imagen 3](https://github.com/uxsanchez/Arduino/blob/master/_1200586.JPG)
