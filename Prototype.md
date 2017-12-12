@@ -28,7 +28,8 @@ For the buttons to work, we had to solder them to the cables. We have only solde
 ![Imagen 10](https://github.com/uxsanchez/Arduino/blob/master/_1200614.JPG)
 
 
-These buttons were soldered to some cables that were cut to the right size so that we reached the plate. But these cables could not be attached directly to the board so we had to solder the cables for the second time with the correct cables that had the projections to be able to be connected.
+
+These buttons were soldered to some cables that were cut to the right size so that we reached the plate. But these cables could not be attached directly to the board so we had to solder the long cables for the second time with the correct cables that had the projections to be able to be connected.
 
 ![Imagen 11](https://github.com/uxsanchez/Arduino/blob/master/_1200618.JPG)
 
