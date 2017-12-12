@@ -8,9 +8,9 @@ The scape room is divided into several tests, so we will explain them step by st
 
 ### INSPIRATION
 
-[First Ideas](https://github.com/uxsanchez/Arduino/wiki/First_Ideas)
+[First Ideas](https://github.com/uxsanchez/Arduino/wiki/First-Ideas)
 
-[Final Idea](https://github.com/uxsanchez/Arduino/wiki/Final_Idea)
+[Final Idea](https://github.com/uxsanchez/Arduino/wiki/Final-Idea)
 
 ### IDEATION
 
@@ -18,13 +18,13 @@ The scape room is divided into several tests, so we will explain them step by st
 
 [Flowchart](https://github.com/uxsanchez/Arduino/wiki/Flowchart)
 
-[First Separated Codes](https://github.com/uxsanchez/Arduino/wiki/First_Separated_Codes)
+[First Separated Codes](https://github.com/uxsanchez/Arduino/wiki/First-Separated-Codes)
 
 [Music and Videos](https://github.com/uxsanchez/Arduino/wiki/Music-and-Videos)
 
 ### IMPLEMENTATION
 
-[Final Code](https://github.com/uxsanchez/Arduino/wiki/Final_Code)
+[Final Code](https://github.com/uxsanchez/Arduino/wiki/Final-Code)
 
 [Diagram](https://github.com/uxsanchez/Arduino/wiki/Diagram)
 
