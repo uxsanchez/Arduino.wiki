@@ -9,6 +9,9 @@ There will be many objects in the table and class. It is necessary to notice wel
 
 ![Imagen 2](https://github.com/uxsanchez/Arduino/blob/master/_1200584.JPG)
 
+This posit is not a test, but a guide for the second test, it is in the second table and it indicates with the arrow where the players must go to perform the second test while the time is running.
+
+
 ![Imagen 3](https://github.com/uxsanchez/Arduino/blob/master/_1200586.JPG)
 
 ![Imagen 9](https://github.com/uxsanchez/Arduino/blob/master/_1200609.JPG)
