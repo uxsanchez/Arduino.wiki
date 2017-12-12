@@ -9,6 +9,6 @@ So our code, firstly, will be divided in the following parts:
 
 ## PROCESSING
 
-[Code 3](https://github.com/uxsanchez/Arduino/wiki/Code_1)
+[Code 3](https://github.com/uxsanchez/Arduino/wiki/Code_3)
 
-[Code 4](https://github.com/uxsanchez/Arduino/wiki/Code_2)
+[Code 4](https://github.com/uxsanchez/Arduino/wiki/Code_4)
