@@ -10,7 +10,7 @@ There will be many objects in the table and class. It is necessary to notice wel
 ![Imagen 2](https://github.com/uxsanchez/Arduino/blob/master/_1200584.JPG)
 
 This post-it is not a test, but a guide for the second test, it is in the second table and it indicates with the arrow where the players must go to perform the second test while the time is running. 
-What is written in the post-it is what should be done in the next test.
+What is written in the post-it is what should be done in the next test. This phase is supposed to be done in the blackboard but we were not able to have one, so we had to improvise this with some post-its.
 
 
 ![Imagen 3](https://github.com/uxsanchez/Arduino/blob/master/_1200586.JPG)
