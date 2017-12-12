@@ -15,6 +15,10 @@ What is written in the posit is what should be done in the next test.
 
 ![Imagen 3](https://github.com/uxsanchez/Arduino/blob/master/_1200586.JPG)
 
+
+As you can see in the photo, an easy and inexpensive way to keep the button stuck on the wall, we chose the blue tack.
+
+
 ![Imagen 9](https://github.com/uxsanchez/Arduino/blob/master/_1200609.JPG)
 
 ![Imagen 10](https://github.com/uxsanchez/Arduino/blob/master/_1200614.JPG)
