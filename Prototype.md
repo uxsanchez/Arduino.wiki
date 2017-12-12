@@ -40,6 +40,9 @@ This is the second test that is related to the first. Once you know the forms of
 
 ![Imagen 1](https://github.com/uxsanchez/Arduino/blob/master/_1200580.JPG)
 
+
+In these two photos you can see how we put all the connections in a retired chair and we put the curtain of the sale around it, covering it so we avoid someone coming and can break something besides being more aesthetic.
+
 ![Imagen 4](https://github.com/uxsanchez/Arduino/blob/master/_1200592.JPG)
 
 ![Imagen 5](https://github.com/uxsanchez/Arduino/blob/master/_1200594.JPG)
