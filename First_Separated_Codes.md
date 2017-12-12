@@ -12,3 +12,7 @@ So our code, firstly, will be divided in the following parts:
 [Code 3](https://github.com/uxsanchez/Arduino/wiki/Code_3)
 
 [Code 4](https://github.com/uxsanchez/Arduino/wiki/Code_4)
+
+[Code 5](https://github.com/uxsanchez/Arduino/wiki/Code_5)
+
+[Code 6](https://github.com/uxsanchez/Arduino/wiki/Code_6)
