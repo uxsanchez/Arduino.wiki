@@ -22,6 +22,9 @@ Here you can see only one but this process of gluing is done with the seven butt
 
 ![Imagen 9](https://github.com/uxsanchez/Arduino/blob/master/_1200609.JPG)
 
+
+For the buttons to work, we had to solder them to the cables. We have only soldered the two outputs of the buttons. This process was done repeatedly with each and every one of the buttons.
+
 ![Imagen 10](https://github.com/uxsanchez/Arduino/blob/master/_1200614.JPG)
 
 ![Imagen 11](https://github.com/uxsanchez/Arduino/blob/master/_1200618.JPG)
