@@ -1,7 +1,9 @@
 Here we have all the steps we have done to make our scape room real. 
 
 First we printed all the photos that were glued with blue tack to the wall. These were stuck on top of the buttons so they wouldn't be seen, these buttons were glued in the same way as the pictures on the wall. The cables to which the buttons are connected to the Arduino board were previously welded. Here you have all the photos during the process:
+***
 
+The objective of the first test is to draw on the postulates the shapes of each object written on the left. This test is very simple, it is also necessary to do the second test.
 ![Imagen 2](https://github.com/uxsanchez/Arduino/blob/master/_1200584.JPG)
 
 ![Imagen 3](https://github.com/uxsanchez/Arduino/blob/master/_1200586.JPG)
