@@ -16,3 +16,5 @@ So our code, firstly, will be divided in the following parts:
 [Code 5](https://github.com/uxsanchez/Arduino/wiki/Code_5)
 
 [Code 6](https://github.com/uxsanchez/Arduino/wiki/Code_6)
+
+[Code 7](https://github.com/uxsanchez/Arduino/wiki/Code_7)
