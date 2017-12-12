@@ -1,3 +1,5 @@
+This is the code to get information from the buttons, to know if they are pressed or not.
+
 ```java
 void setup() {
   // initialize the serial communication:
