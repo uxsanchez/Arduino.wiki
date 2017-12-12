@@ -30,3 +30,14 @@
 ## Scenic components
 
 - 8 painting posters
+
+- 1 computer 
+
+- 2 chairs 
+
+- 2 books 
+
+- 1 rubber 
+- 1 Posit 
+- 1 Table 
+- 1 
