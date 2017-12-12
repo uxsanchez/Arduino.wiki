@@ -39,6 +39,8 @@
 
 - 2 books 
 
+![Imagen 6](https://github.com/uxsanchez/Arduino/blob/master/_1200597.JPG)
+
 - 1 rubber 
 
 ![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/goma-de-borrar-milan-428-triangular.jpg)
