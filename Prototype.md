@@ -47,6 +47,9 @@ In these two photos you can see how we put all the connections in a retired chai
 
 ![Imagen 5](https://github.com/uxsanchez/Arduino/blob/master/_1200594.JPG)
 
+
+Once you finish the second test successfully, a screen of the color of one of the books located in front of the screen appears and a number must be guessed to which it refers. There are two books together, one for each player. One of the books is to mislead as it has no page or anything. The other book of the same color of the screen does have pages. The number 66 on the screen refers to the page number, if some of the players realize this reference can continue playing.
+
 ![Imagen 6](https://github.com/uxsanchez/Arduino/blob/master/_1200597.JPG)
 
 ![Imagen 7](https://github.com/uxsanchez/Arduino/blob/master/_1200600.JPG)
