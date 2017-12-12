@@ -33,12 +33,31 @@
 
 - 1 computer 
 
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/2011-macbook-pro.png)
+
 - 2 chairs 
 
 - 2 books 
 
-
 - 1 rubber 
+
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/goma-de-borrar-milan-428-triangular.jpg)
+
 - 1 plug 
+
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/0817c73ea71f897adad86763d1edff53--cable-los.jpg)
 - 1 table 
+
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/lessless-mesa-rectangular-molteni-c.jpg)
+
 - 1 post-it 
+
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/post-it-1495148_960_720.jpg)
+
+- 1 projector
+
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/Epson-Pro-Cinema-6040B-un-proyector-de-sala-de-cine.jpg)
+
+- 1 blue tack
+
+![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/34114124_1.jpg)
