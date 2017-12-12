@@ -17,6 +17,7 @@ What is written in the posit is what should be done in the next test.
 
 
 As you can see in the photo, an easy and inexpensive way to keep the button stuck on the wall, we chose the blue tack.
+Here you can see only one but this process of gluing is done with the seven buttons that we have. Although in some it was not necessary since they do not work, they are only to deceive the player.
 
 
 ![Imagen 9](https://github.com/uxsanchez/Arduino/blob/master/_1200609.JPG)
