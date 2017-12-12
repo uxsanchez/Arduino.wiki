@@ -31,6 +31,8 @@
 
 - 8 painting posters
 
+![](https://github.com/uxsanchez/Arduino/blob/master/2.jpg)
+
 - 1 computer 
 
 ![](https://github.com/hidalgoclau/Arduino-Proyect/blob/master/2011-macbook-pro.png)
