@@ -1,4 +1,4 @@
-This our complete diagram to see how components are connected and understand better what we are talking about in this project. In the diagram we can found:
+This is the circuit diagram to see how components are connected and understand better what we are talking about in this project. In the diagram we can found:
 
 * 1 x FSR sensor
 * 1 x Resistor
@@ -7,3 +7,7 @@ This our complete diagram to see how components are connected and understand bet
 * 1 x Protoboard
 
 ![Diagram](https://github.com/uxsanchez/Arduino/blob/master/dia.png)
+
+And this the complete diagram:
+
+![Diagram Complete](https://github.com/uxsanchez/Arduino/blob/master/todo.png)
