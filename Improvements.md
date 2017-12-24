@@ -1,0 +1,1 @@
+Future improvements would be to do it with more time so that the wires don't appear in the wall, try to hide them. Another would be to ornament the room making feel better the sensation of being trapped. Moreover, to make a video explaining how each phase works and making more elaborated proves.
