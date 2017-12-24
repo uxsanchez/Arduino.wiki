@@ -35,3 +35,5 @@ The scape room is divided into several tests, so we will explain them step by st
 [Budget](https://github.com/uxsanchez/Arduino/wiki/Budget)
 
 [Bibliography](https://github.com/uxsanchez/Arduino/wiki/Bibliography)
+
+[Improvements](https://github.com/uxsanchez/Arduino/wiki/Improvements)
